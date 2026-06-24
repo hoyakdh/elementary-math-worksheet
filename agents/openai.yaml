@@ -1,0 +1,4 @@
+interface:
+  display_name: "초등 수학 시험지 만들기"
+  short_description: "EBS·아이스크림 유형을 참고한 그림 포함 DOCX를 생성합니다"
+  default_prompt: "Use $elementary-math-worksheet to create a Korean elementary math worksheet as a DOCX."
